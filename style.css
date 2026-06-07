@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+
+}
+
+.buttons {
+    background-color: rgb(113, 113, 205);
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20%;
+    font-size: 2rem;
+}
+
+.but {
+    padding: 2%;
+    border-radius: 15%;
+    cursor: pointer;
+    z-index: 1000;
+    background-color: rgb(99, 99, 200);
+    border: 8px solid blue;
+}
+
+.sky {
+    background: url(background.jpg);
+    height: 100vh;
+    width: 200vw;
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+    background-repeat: repeat-x;
+    /* animation: skymove 0.6s linear infinite; */
+
+
+}
+
+.trees {
+    background: url(trees.png);
+    aspect-ratio: 16/7;
+    width: 150vw;
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+    background-repeat: repeat-x;
+    position: absolute;
+    top: -9%;
+    /* animation: treesmove 0.6s linear infinite; */
+
+}
+
+.track {
+    background: url(track.png);
+    /* height: auto; */
+    width: 150vw;
+    /* background-repeat: no-repeat; */
+    background-size: contain;
+    background-repeat: repeat-x;
+    aspect-ratio: 16/7;
+    position: absolute;
+    top: 74%;
+    /* animation: trackmove 0.6s linear infinite; */
+
+}
+
+.car {
+    background: url(car_body.png);
+    /* height: 35vw; */
+    width: 80vw;
+    background-repeat: no-repeat;
+    background-size: contain;
+    aspect-ratio: 16/7;
+    /* adjust to your car image */
+    position: absolute;
+    top: -28%;
+    left: 10%;
+
+}
+
+.leftwheel {
+    background: url(car_wheel_left.png);
+    width: 19vw;
+    height: 19vw;
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    top: 22%;
+    left: 9%;
+    /* animation: wheelsrotate 0.6s linear infinite; */
+}
+
+.rightwheel {
+    background: url(car_wheel_right.png);
+    width: 19vw;
+    height: 19vw;
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    top: 22%;
+    left: 60%;
+    /* animation: wheelsrotate 0.6s linear infinite; */
+
+}
+
+@keyframes wheelsrotate {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes carmove {
+    100% {
+        transform: translateX(50%);
+    }
+}
+
+
+@keyframes trackmove {
+    100% {
+        transform: translateX(-15%);
+    }
+}
+
+@keyframes skymove {
+    100% {
+        transform: translateX(-15%);
+    }
+}
+
+@keyframes treesmove {
+    100% {
+        transform: translateX(-15%);
+    }
+}
+
+@media screen and (max-width: 920px) {
+    .track {
+        background-size: cover;
+    }
+
+    .car {
+        width: 90vw;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .leftwheel {
+        left: 10%;
+        top: 22%;
+    }
+
+    .rightwheel {
+        left: 61%;
+        top: 22%;
+    }
+
+    .track {
+        bottom: 0;
+        top: auto;
+    }
+
+    .trees {
+        top: 14%;
+    }
+
+}
+
+
+@media screen and (max-width: 400px) {
+    .trees {
+        top: 37%;
+    }
+
+}
